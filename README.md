@@ -1,6 +1,6 @@
-# Quiz Web App
+# Fenerbahçe Quiz App
 
-A modern, interactive quiz web application built with FastAPI and a beautiful frontend interface.
+A modern, interactive Fenerbahçe quiz web application built with FastAPI and a beautiful frontend interface. Test your knowledge about Fenerbahçe with 16 challenging questions covering the club's history, legendary players, and achievements.
 
 ## Features
 
@@ -10,6 +10,7 @@ A modern, interactive quiz web application built with FastAPI and a beautiful fr
 - 🎨 Modern, responsive UI design
 - ⌨️ Keyboard shortcuts support (arrow keys, number keys 1-4)
 - 📱 Mobile-friendly design
+- ⚽ 16 carefully crafted Fenerbahçe questions covering history, players, and achievements
 
 ## Installation
 
@@ -57,6 +58,16 @@ http://localhost:8000
 - **Right Arrow**: Next question
 - **1-4**: Select option 1-4 for current question
 
+## Quiz Content
+
+The quiz contains 16 questions about Fenerbahçe covering:
+- Club history and records
+- Legendary players and their achievements
+- Stadium and facilities
+- European competitions
+- Club presidents and management
+- Derbi history
+
 ## Customization
 
 You can customize the quiz by modifying the `quiz_questions` list in `app.py`. Each question follows this structure:
@@ -79,6 +90,7 @@ You can customize the quiz by modifying the `quiz_questions` list in `app.py`. E
 ## License
 
 MIT
+
 
 
 
